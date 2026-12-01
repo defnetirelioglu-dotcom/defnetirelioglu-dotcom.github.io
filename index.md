@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/defnetirelioglu-dotcom) · [LinkedIn]([https://www.linkedin.com/in/defne-tirelioglu](https://teams.cloud.microsoft/l/message/19:18b3c311-1888-4a15-a9dd-9050e0c1250c_d2db83c6-1690-486a-b941-cbfcbfa583df@unq.gbl.spaces/1796126073591?context=%7B%22contextType%22%3A%22chat%22%7D) · defnetirelioglu@gmail.com
+📫 [GitHub](https://github.com/defnetirelioglu-dotcom) · [LinkedIn](https://www.linkedin.com/in/defne-tirelioglu-b00401386?utm_source=share_via&utm_content=profile&utm_medium=member_ios) · defnetirelioglu@gmail.com
 
 ---
 
